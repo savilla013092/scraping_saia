@@ -1,0 +1,23 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Runtime outputs
+Descargas/
+descargas/
+logs/
+archives/
+*.crdownload
+.env
+.env.*
+!.env.example
+
+# Generated state
+log_descargas.csv
+radicados_cache.json
+radicados_cache_2024_2023.json
+
+# OS noise
+Thumbs.db
+.DS_Store
